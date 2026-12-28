@@ -1,0 +1,3 @@
+# Prévia separada: não indexar. O site principal é https://oficialandrericardo.github.io/
+User-agent: *
+Disallow: /
