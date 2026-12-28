@@ -1,4 +1,22 @@
 ---
 layout: default
 ---
-<article><p class="selo">{{ page.categoria }}</p><h1>{{ page.title }}</h1><p class="meta">Andre Ricardo · {{ page.date | date: "%d/%m/%Y" }}</p>{{ content }}<div class="direct"><strong>Quer mais detalhe?</strong><br>Chama no direct do Instagram que eu te explico o passo a passo.</div></article>
+<article>
+<p class="selo">{{ page.categoria }}{% if page.badge %} · {{ page.badge }}{% endif %}{% if page.minutos %} · {{ page.minutos }} min de leitura{% endif %}</p>
+<h1>{{ page.title }}</h1>
+<p class="meta">Andre Ricardo · @oficialandrericardo · {{ page.date | date: "%d/%m/%Y" }}</p>
+{{ content }}
+{% if page.pergunta %}<section class="caixa" aria-label="Pergunta para comentar">
+<h2>💬 Comentar</h2>
+<p id="pergunta-comentar"><strong>{{ page.pergunta }}</strong></p>
+<p>Comente com a sua própria conta no Instagram — sem cadastro nem senha neste site. Não cole link, telefone, CPF, Pix, senha ou código; o comentário segue as regras e os filtros do Instagram.</p>
+<textarea id="comentario" aria-label="Sua resposta" placeholder="Escreva sua resposta aqui"></textarea>
+<p class="aviso" id="comentario-aviso" role="status"></p>
+<button class="botao" id="comentario-enviar" type="button">Responder no Instagram</button>
+<button class="botao" type="button" data-compartilhar>↗ Compartilhar matéria</button>
+</section>{% endif %}
+{% if page.relacionados %}<section aria-label="Continue lendo"><h2>Continue lendo</h2><ul>
+{% for r in page.relacionados %}<li><a href="{{ r.href }}">{{ r.titulo }}</a></li>{% endfor %}
+</ul></section>{% endif %}
+<div class="caixa"><strong>Esta matéria já está completa aqui em cima</strong> — você consegue fazer sem chamar ninguém.<br>Se travar em alguma tela ou quiser ajuda para adaptar ao seu celular, chama no direct do Instagram <strong>@oficialandrericardo</strong>: a equipe te ajuda com o seu caso, sem pedir senha nem código.</div>
+</article>
