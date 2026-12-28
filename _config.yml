@@ -1,7 +1,7 @@
 title: oficialandrericardo
 description: Notícias quentes e passo a passo útil no celular, explicado de forma simples.
 url: "https://oficialandrericardo.github.io"
-baseurl: ""
+baseurl: "/previa-black"
 lang: pt-BR
 permalink: /:title/
 markdown: kramdown
