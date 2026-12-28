@@ -1,3 +1,4 @@
+@font-face{font-family:"Oxanium Tech";src:url("oxanium-tech.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#000;color:#e6e8eb;font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
 a{color:#ffb000}button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
 .top{position:fixed;inset:0 0 auto;height:60px;background:#000;border-bottom:1px solid #1f1f1f;display:flex;align-items:center;gap:10px;padding:0 14px;z-index:50}
@@ -24,3 +25,6 @@ ol li,ul li{margin:.5em 0}img{max-width:100%;height:auto}
 .folha h2{margin:4px 6px 10px;font-size:19px}.folha a,.folha button{display:flex;align-items:center;min-height:48px;padding:0 14px;color:#fff;text-decoration:none;background:none;border:0;width:100%;text-align:left;border-radius:12px}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+/* Letras tech (Oxanium, OFL) só em títulos/marca/selos/botões; corpo segue fonte do sistema. */
+h1,h2,h3,.marca,.selo,.seguir,.botao,.compartilhar,.subir,.ler,.painel a,.painel button,.folha a,.folha button{font-family:"Oxanium Tech",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2{letter-spacing:.01em}
